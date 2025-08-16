@@ -1,0 +1,34 @@
+websites:
+  - name: "JobStash"
+    url: "https://jobstash.xyz/jobs"
+    selectors:
+      title: "title"
+      body: "body"
+      links: "a"
+      cards: ".job-card"
+      job_title: ".job-title"
+      job_link: ".job-link"
+      company: ".vacancy-title"
+      paragraphs: "p"
+      headings: "h1, h2, h3, h4, h5, h6"
+    keywords:
+      - "developer"
+      - "software engineer"
+      - "programmer"
+
+  - name: "Careers24"
+    url: "https://www.careers24.com/jobs/kw-developer/rmt-incl/"
+    selectors:
+      title: "title"
+      body: "body"
+      links: "a"
+      cards: ".job-card"
+      job_title: ".job-title"
+      job_link: ".job-link"
+      company: ".vacancy-title"
+      paragraphs: "p"
+      headings: "h1, h2, h3, h4, h5, h6"
+    keywords:
+      - "developer"
+      - "software engineer"
+      - "programmer"
