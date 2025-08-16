@@ -1,6 +1,6 @@
 # Web Scraper with AI Analysis
 
-A Rust-based web scraper that combines web scraping with AI analysis to find and analyze job listings.
+A Rust-based web scraper that combines web scraping with AI analysis to find and analyze job listings. (This is a minimal viable product - MVP - version.)
 
 ## Features
 
